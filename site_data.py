@@ -381,11 +381,9 @@ REAL_ESTATE: list[RealEstateListing] = [
 IMAGES = {
     "logo": "images/logo-lockup.png",
     "workshop": "images/hero-custom.png",
-    "ligornetto": "images/ligornetto-finestra.jpg",
+    "ligornetto": "images/hero-test.png",
     "hero": [
-        "images/ligornetto-finestra.jpg",
-        "images/hero-custom.png",
-        "images/logo-lockup.png",
+        "images/hero-test.png"
     ],
     "projects": {
         "ligornetto": "images/ligornetto-finestra.jpg",
